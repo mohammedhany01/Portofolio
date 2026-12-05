@@ -18,7 +18,8 @@ React 18 + Vite + Framer Motion + Lucide. No backend, no API keys.
 أو من الـ CMD:
 
 ```bat
-cd /d E:\Portfolio-New
+git clone https://github.com/mohammedhany01/Portofolio.git
+cd Portofolio
 npm install
 npm run dev
 ```
