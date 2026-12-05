@@ -32,7 +32,7 @@ export default function Hero({ onTalk, mood }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
           >
-            <span className="dot" /> AI portfolio · Cairo, EG
+            <span className="dot" /> Full-Stack Developer · Cairo, EG
           </motion.p>
 
           <motion.h1
