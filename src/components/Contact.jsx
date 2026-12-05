@@ -15,7 +15,7 @@ export default function Contact() {
       <div className="wrap">
         <Reveal className="section__head">
           <p className="label">
-            <span>05</span> Contact
+            <span>06</span> Contact
           </p>
           <h2>
             Let's build

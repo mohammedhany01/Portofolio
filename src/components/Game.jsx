@@ -96,7 +96,7 @@ export default function Game() {
       <div className="wrap">
         <Reveal className="section__head">
           <p className="label">
-            <span>04</span> Arcade
+            <span>05</span> Arcade
           </p>
           <h2>
             Core reflex.

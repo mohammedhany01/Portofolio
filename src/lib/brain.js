@@ -99,6 +99,12 @@ const entries = [
       'Cairo, Egypt. That is GMT plus two, if you are working out a time to talk.',
   },
   {
+    id: 'certifications',
+    tags: ['certificate', 'certificates', 'certification', 'certified', 'huawei', 'cisco', 'networking academy', 'ict academy'],
+    answer:
+      'Six course completion certificates are on the wall: four from Huawei ICT Academy, on AI, cloud computing, data management and information representation, and two from Cisco Networking Academy, Python Essentials 1 and 2. Each card opens the certificate itself.',
+  },
+  {
     id: 'education',
     tags: ['study', 'studying', 'education', 'school', 'university', 'course', 'learned', 'self taught'],
     answer:

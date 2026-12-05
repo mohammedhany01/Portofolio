@@ -4,13 +4,14 @@ import Hero from './components/Hero.jsx'
 import About from './components/About.jsx'
 import Skills from './components/Skills.jsx'
 import Projects from './components/Projects.jsx'
+import Certifications from './components/Certifications.jsx'
 import Game from './components/Game.jsx'
 import Contact from './components/Contact.jsx'
 import Dock from './components/Dock.jsx'
 import { sectionLines } from './data/profile.js'
 import { speak, stopSpeaking, speechSupported } from './lib/speech.js'
 
-const SECTION_IDS = ['about', 'skills', 'work', 'arcade', 'contact']
+const SECTION_IDS = ['about', 'skills', 'work', 'certifications', 'arcade', 'contact']
 
 export default function App() {
   const [soundOn, setSoundOn] = useState(() => {
@@ -82,6 +83,7 @@ export default function App() {
         <About />
         <Skills />
         <Projects />
+        <Certifications />
         <Game />
         <Contact />
       </main>
