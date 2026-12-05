@@ -24,7 +24,7 @@ npm install
 npm run dev
 ```
 
-بعدها افتح: http://localhost:5173
+بعدها افتح: http://localhost:5173/Portofolio/
 
 للنسخة الجاهزة للنشر:
 
