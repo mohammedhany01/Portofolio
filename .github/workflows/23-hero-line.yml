@@ -1,0 +1,21 @@
+name: Hero line
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hero:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reword the hero line
+        run: |
+          set -e
+          sed -i 's/AI portfolio · Cairo, EG/Full-Stack Developer · Cairo, EG/' src/components/Hero.jsx
+          git config user.name "Mohammed Hany"
+          git config user.email "mh6981519@gmail.com"
+          git commit -am "Reword hero line to Full-Stack Developer"
+          git push
