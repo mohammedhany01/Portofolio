@@ -1,0 +1,40 @@
+name: Fix certificate file names
+
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-file-names.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename the uploaded files to their real paths
+        run: |
+          set -e
+          rm -rf .github/workflows/fix-file-names.yml
+          git mv -f public/certifications/7-overview-of-ai.jpg public/certifications/overview-of-ai.jpg
+          git mv -f public/certifications/8-cloud-computing.jpg public/certifications/cloud-computing.jpg
+          git mv -f public/certifications/9-data-management-and-analysis.jpg public/certifications/data-management-and-analysis.jpg
+          git mv -f public/certifications/10-information-representation.jpg public/certifications/information-representation.jpg
+          git mv -f public/certifications/11-python-essentials-1.jpg public/certifications/python-essentials-1.jpg
+          git mv -f public/certifications/12-python-essentials-2.jpg public/certifications/python-essentials-2.jpg
+          git mv -f src/styles/13-site.css src/styles/site.css
+          git mv -f src/components/14-Certifications.jsx src/components/Certifications.jsx
+          git mv -f src/components/15-Nav.jsx src/components/Nav.jsx
+          git mv -f src/components/16-Game.jsx src/components/Game.jsx
+          git mv -f src/components/17-Contact.jsx src/components/Contact.jsx
+          git mv -f src/data/18-certificates.js src/data/certificates.js
+          git mv -f src/data/19-profile.js src/data/profile.js
+          git mv -f src/lib/20-brain.js src/lib/brain.js
+          git mv -f src/21-App.jsx src/App.jsx
+          git config user.name "Mohammed Hany"
+          git config user.email "mh6981519@gmail.com"
+          git add -A
+          git commit -m "Move the uploaded files to their real paths"
+          git push
