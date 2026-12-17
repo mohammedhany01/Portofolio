@@ -100,9 +100,9 @@ const entries = [
   },
   {
     id: 'certifications',
-    tags: ['certificate', 'certificates', 'certification', 'certified', 'huawei', 'cisco', 'networking academy', 'ict academy'],
+    tags: ['certificate', 'certificates', 'certification', 'certified', 'huawei', 'cisco', 'networking academy', 'ict academy', 'google cloud', 'anthropic', 'claude', 'generative ai'],
     answer:
-      'Six course completion certificates are on the wall: four from Huawei ICT Academy, on AI, cloud computing, data management and information representation, and two from Cisco Networking Academy, Python Essentials 1 and 2. Each card opens the certificate itself.',
+      'Eight course completion certificates are on the wall: four from Huawei ICT Academy, on AI, cloud computing, data management and information representation, two from Cisco Networking Academy, Python Essentials 1 and 2, Introduction to Generative AI from Google Cloud Skills Boost, and AI Fluency: Framework and foundations from Anthropic Claude Academy. Each card opens the certificate itself.',
   },
   {
     id: 'education',

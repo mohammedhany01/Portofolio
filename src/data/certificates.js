@@ -56,4 +56,21 @@ export const certificates = [
     ref: 'e7367865-dfbf-4ea6-9ae8-c2f64db922bd',
     image: './certifications/python-essentials-2.jpg',
   },
+  {
+    id: 'introduction-to-generative-ai',
+    title: 'Introduction to Generative AI',
+    issuer: 'Google Cloud Skills Boost',
+    date: '2026-12-17',
+    shown: '17 Dec 2026',
+    image: './certifications/introduction-to-generative-ai.jpg',
+  },
+  {
+    id: 'ai-fluency',
+    title: 'AI Fluency: Framework and foundations',
+    issuer: 'Anthropic Claude Academy',
+    date: '2026-12-17',
+    shown: '17 Dec 2026',
+    ref: '32fd35407e2691c886c030c8d9fe4b22',
+    image: './certifications/ai-fluency.jpg',
+  },
 ]

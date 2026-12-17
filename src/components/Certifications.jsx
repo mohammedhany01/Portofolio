@@ -12,14 +12,15 @@ export default function Certifications() {
               <span>04</span> Certifications
             </p>
             <h2>
-              Six courses,
+              Eight courses,
               <br />
               <em>finished and on paper.</em>
             </h2>
           </div>
           <p className="certs__note">
-            Course completion certificates from Huawei ICT Academy and Cisco Networking Academy. They certify the
-            courses, not a vendor exam. Open any card to read the certificate.
+            Course completion certificates from Huawei ICT Academy, Cisco Networking Academy, Google Cloud Skills
+            Boost and Anthropic Claude Academy. They certify the courses, not a vendor exam. Open any card to read
+            the certificate.
           </p>
         </Reveal>
 
@@ -31,7 +32,7 @@ export default function Certifications() {
                 href={c.image}
                 target="_blank"
                 rel="noreferrer noopener"
-                aria-label={`${c.title}, ${c.issuer}, certificate ${c.ref}`}
+                aria-label={`${c.title}, ${c.issuer}${c.ref ? `, certificate ${c.ref}` : ''}`}
               >
                 <div className="cert__media">
                   <img src={c.image} alt={`${c.title} certificate from ${c.issuer}`} loading="lazy" />
@@ -48,7 +49,7 @@ export default function Certifications() {
                   <h3>{c.title}</h3>
                   <div className="cert__meta">
                     <span>{c.shown}</span>
-                    <span className="cert__ref">{c.ref}</span>
+                    {c.ref && <span className="cert__ref">{c.ref}</span>}
                   </div>
                 </div>
               </a>

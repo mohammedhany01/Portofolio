@@ -53,7 +53,7 @@ export const sectionLines = {
   skills: 'Stack check. Django and DRF on the back, React on the front. That is the spine of everything he builds.',
   work: 'Seven repositories. All real, all linked, all his.',
   certifications:
-    'Six course certificates: four from Huawei ICT Academy, two from Cisco. Every card opens the certificate itself.',
+    'Eight course certificates: four from Huawei ICT Academy, two from Cisco, one from Google Cloud Skills Boost, one from Anthropic Claude Academy. Every card opens the certificate itself.',
   arcade: 'Thirty seconds, one core. Tap the lit nodes before they fade.',
   contact: 'Hiring, or need something built? This is the part that matters.',
 }
